@@ -1,29 +1,19 @@
-This is a Jekyll website. You need to have [Ruby](https://www.ruby-lang.org/) installed to use Jekyll. See the [Jekyll Installation Guide](https://jekyllrb.com/docs/installation/).
-
-GitHub places some restrictions on the version of Jekyll and associated plug-ins used. To manage this you need to get the [Bundler](https://bundler.io/) gem and use it with the `Gemfile` provided in the repo root. To get Bundler use:
+Build the site with:
 
 ```shell
-gem install bundler
+bundle exec build
 ```
 
-To install the Jekyll and associated gems, move into the folder containing `Gemfile` and do:
+If there are no errors the built site will appear in the `_site` directory.
 
-```shell
-bundle install
-```
-
-Once that is done make sure to always prefix your Jekyll commands with `bundle exec`.
-
-Jekyll provides a test server that can be reached from your web browser at `http://127.0.0.1:4000`.
+To view changes as you make them use Jekyll's built in test server. Run
 
 ```shell
 bundle exec jekyll serve
 ```
 
-Now every time you save a file Jekyll will rebuild the site. You will need to refresh your browser to see the changes.
+This starts the server and watches for updates. The site is rebuilt after every save. Point your browser at `http://127.0.0.1:4000` and refresh after you have saved changes to see the changes made to the site. 
 
 To exit the server press `ctrl-c`.
 
 > **Note:** any changes to `_config.yml` will not take effect until you have stopped and restarted the server.
-
-To build the site
