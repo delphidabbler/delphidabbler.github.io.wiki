@@ -1,5 +1,3 @@
-# Welcome
-
 Welcome to the _`delphidabbler.github.io`_ development wiki.
 
 ## Contents
