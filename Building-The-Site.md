@@ -27,7 +27,3 @@ To exit the server press `ctrl-c`.
 > **Note:** any changes to `_config.yml` will not take effect until you have stopped and restarted the server.
 
 To build the site
-
-***
-
-[Home](https://github.com/delphidabbler/delphidabbler.github.io/wiki)
