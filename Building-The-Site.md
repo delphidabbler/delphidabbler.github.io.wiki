@@ -1,7 +1,7 @@
 Build the site with:
 
 ```shell
-bundle exec build
+bundle exec jekyll build
 ```
 
 If there are no errors the built site will appear in the `_site` directory.
