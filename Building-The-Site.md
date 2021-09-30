@@ -1,6 +1,6 @@
 Build the site with:
 
-```shell
+```ruby
 bundle exec jekyll build
 ```
 
@@ -8,7 +8,7 @@ If there are no errors the built site will appear in the `_site` directory.
 
 To view changes as you make them use Jekyll's built in test server. Run
 
-```shell
+```ruby
 bundle exec jekyll serve
 ```
 
