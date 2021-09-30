@@ -19,7 +19,7 @@ Each type of software has slightly different data associated with it and slightl
 | `repo-name` | Name of the provider of the repository where the source code is under version control. Valid values are `SourceForge` and `GitHub` |
 | `repo-url` | URL of the repository where the source code can be found. For applications this is the actual repo name but for code library items it represents the sub directory of the code library repo where the particular library project is located. |
 | `want-header-buttons` | Boolean value indicating if the page header should display download and repository link buttons. |
-| `mothballed` | Boolean value indicating whether the software item is mothballed. |
+| `status` | Status the software item. Permissable values are: `current` - currently under development, `mothballed` - no longer developed or `obsolete` - no longer developed and obsolete (should not be used). |
 
 ## Front Matter Unique To Applications
 
@@ -31,6 +31,7 @@ Each type of software has slightly different data associated with it and slightl
 
 | Identifier | Remarks |
 |------------|---------|
+| `dl-file-prefix` | First part of the name of the download zip file. This prefix is followed by the version number and `.zip` |
 | `platforms` | Array of platforms at which the project can be targeted. Valid values are one or more of `Win32` and `Win64` |
 | `frameworks` | Array of frameworks that the project is compatible with. Valid values are one or more of `VCL`, `FMX`, `RTL` and `IDE`. |
 | `compatibility` | Versions of Delphi with which the library project will compile. |
