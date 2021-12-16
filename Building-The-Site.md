@@ -17,5 +17,3 @@ This starts the server and watches for updates. The site is rebuilt after every 
 To exit the server press `ctrl-c`.
 
 Note: any changes to `_config.yml` will not take effect until you have stopped and restarted the server.
-
-> **IMPORTANT:** When building a version of the site that will be uploaded to the server ***always*** build with `bundle exec jekyll build`.
